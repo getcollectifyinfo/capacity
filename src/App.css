@@ -1,0 +1,72 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.left-panel {
+  flex: 2;
+  background-color: #eaeaea; /* Light gray from screenshot */
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Align fire button to bottom */
+  align-items: center;
+}
+
+.right-panel {
+  flex: 1;
+  background-color: #b0b0b0; /* Darker gray from screenshot */
+  position: relative;
+  border-left: 2px solid #999;
+}
+
+.fire-button-container {
+  width: 100%;
+  padding-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+.fire-button {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 15px 40px;
+  width: 300px;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: all 0.1s ease;
+  font-family: 'Courier New', monospace; /* Stencil-like font attempt */
+}
+
+.fire-button.active {
+  background-color: #ddd;
+  transform: translateY(2px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
